@@ -1,23 +1,21 @@
 ---
 title: "Registration"
-description: "Registration for presenters and authors/co-authors is open"
+description: "Registration for CHR2027 is open"
 draft: false
 ---
 
-Registration is opening in two phases so that authors of accepted contributions have an opportunity to confirm their attendance before places are made available to non-presenting participants.
+## Registration - Open
 
-## Registration for Authors, Co-authors, and Presenters - Open
+Registration for CHR2027 is now open through the **University of Manchester eStore**. The same registration link is used by everyone: authors, co-authors, and presenters of accepted contributions, as well as general attendees.
 
-Registration is now open through the **University of Manchester eStore** for presenters and for all authors and co-authors of accepted contributions, including those who will not personally deliver the presentation. At least one author of every accepted paper must register for the conference by **December 7, 2026** and present the paper in person in Manchester. If no author has registered by that date, the presentation will be removed from the programme. Authors who already know that in-person presentation will not be possible should contact [pc@computational-humanities-research.org](mailto:pc@computational-humanities-research.org) as soon as possible.
-
-<a href="https://estore.manchester.ac.uk/conferences-and-events/faculty-of-humanities/school-of-arts-languages-and-culture/digital-humanities/chr2027-computational-humanities-research-january-2027" class="banner" target="_blank" rel="noopener noreferrer" aria-label="Register as a CHR2027 presenter, author, or co-author through the University of Manchester eStore (opens in a new tab)">
-  <h2>Author, co-author, and presenter registration</h2>
+<a href="https://estore.manchester.ac.uk/conferences-and-events/faculty-of-humanities/school-of-arts-languages-and-culture/digital-humanities/chr2027-computational-humanities-research-january-2027" class="banner" target="_blank" rel="noopener noreferrer" aria-label="Register for CHR2027 through the University of Manchester eStore (opens in a new tab)">
+  <h2>Register for CHR2027</h2>
   <div class="banner-footer"><div class="arrow" aria-hidden="true">→</div></div>
 </a>
 
-## General Attendance - Opens Soon
+### Authors of Accepted Contributions
 
-Registration for participants who are not authors, co-authors, or presenters of accepted contributions will open after the initial author-registration period. A separate general-attendance link will be published here when this phase opens. Both registration routes will use the University of Manchester eStore.
+At least one author of every accepted paper must register for the conference by **December 7, 2026** and present the paper in person in Manchester. If no author has registered by that date, the presentation will be removed from the programme. Authors who already know that in-person presentation will not be possible should contact [pc@computational-humanities-research.org](mailto:pc@computational-humanities-research.org) as soon as possible.
 
 ## Registration Fees
 
@@ -34,9 +32,14 @@ These fees apply to onsite participation in Manchester. There is currently no on
 
 Further information about payment and cancellations will be added once arrangements are confirmed.
 
-## Workshop Registration - Opens Later
+## Workshop Registration - Open
 
-**Workshop registration is not yet open and will open at a later date.** Workshop bookings are separate from main conference registration. Authors, co-authors, and presenters who are currently eligible to register for the conference can do so now and book workshops separately once workshop registration opens. The workshop booking link will be published here when registration opens.
+Workshop registration is now open through the **University of Manchester eStore**. Workshop bookings are separate from main conference registration and use their own registration link.
+
+<a href="https://estore.manchester.ac.uk/conferences-and-events/faculty-of-humanities/school-of-arts-languages-and-culture/digital-humanities/chr2027-computational-humanities-research-workshops" class="banner" target="_blank" rel="noopener noreferrer" aria-label="Register for CHR2027 workshops through the University of Manchester eStore (opens in a new tab)">
+  <h2>Register for CHR2027 workshops</h2>
+  <div class="banner-footer"><div class="arrow" aria-hidden="true">→</div></div>
+</a>
 
 Each pre-conference workshop costs **£40** and must be registered for individually. Workshop fees are additional to the main conference registration fee and include lunch and refreshments on the workshop day.
 
@@ -57,7 +60,7 @@ Student fees are available only to people enrolled as Bachelor's (BA), Master's 
 
 ## Low-income Rate
 
-The low-income rate is available with either regular or student registration. It is self-declared, and no supporting financial documentation is required. It is intended for participants for whom paying the standard fee would create a significant financial barrier. Relevant circumstances may include precarious, fractional, low-paid, or unpaid employment; unemployment or underemployment; or other personal, professional, or socioeconomic circumstances. This list is not exhaustive, and we ask participants to select the reduced rate in good faith. If you are unsure whether it is appropriate for you, please contact [pc@computational-humanities-research.org](mailto:pc@computational-humanities-research.org).
+The low-income rate is available with either regular or student registration. It is self-declared, and no supporting financial documentation is required. It is intended for participants for whom paying the standard fee would create a significant financial barrier. Relevant circumstances may include precarious, fractional, low-paid, or unpaid employment; unemployment or underemployment; or other personal, professional, or socioeconomic circumstances. This list is not exhaustive, and we ask participants to select the reduced rate in good faith. If you are unsure whether it is appropriate for you, please contact [local@computational-humanities-research.org](mailto:local@computational-humanities-research.org).
 
 ## Bursaries
 
@@ -75,4 +78,4 @@ Further arrangements will be announced later, including the participating venues
 
 ## Questions and Requirements
 
-Participants will be able to provide access, dietary, allergen, religious, caring, and other participation requirements as part of the registration process, either through the eStore or a linked follow-up form. For questions about registration, please contact [pc@computational-humanities-research.org](mailto:pc@computational-humanities-research.org). For venue or local arrangements, please contact [local@computational-humanities-research.org](mailto:local@computational-humanities-research.org).
+Participants will be able to provide access, dietary, allergen, religious, caring, and other participation requirements as part of the registration process, either through the eStore or a linked follow-up form. For questions about registration, the venue, or local arrangements, please contact [local@computational-humanities-research.org](mailto:local@computational-humanities-research.org).

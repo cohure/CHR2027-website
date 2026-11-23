@@ -30,7 +30,7 @@ Each workshop costs **£40**, and participants must register for each workshop i
 
 Participants may register for **one morning and one afternoon workshop**, but cannot attend two workshops running at the same time.
 
-**Workshop registration is not yet open and will open at a later date.** See the [registration page](/registration/) for updates on workshop booking.
+**Workshop registration is now open** through the [University of Manchester eStore](https://estore.manchester.ac.uk/conferences-and-events/faculty-of-humanities/school-of-arts-languages-and-culture/digital-humanities/chr2027-computational-humanities-research-workshops). See the [registration page](/registration/) for more information on fees and booking.
 
 ## Workshop Descriptions
 

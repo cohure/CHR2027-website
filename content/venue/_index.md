@@ -35,7 +35,9 @@ layout: single
 }
 </style>
 
-The CHR2027 conference will take place at **The University of Manchester**. Manchester is a major UK city with a rich cultural, industrial, scientific, and creative history, and the University offers a large city-centre campus with teaching, research, cultural, and visitor facilities.
+<div class="space" style="padding-top:1%;"></div>
+
+The CHR2027 conference will take place at **<a href="https://maps.app.goo.gl/s7tfJrDo2SX39xJa9" target="_blank" rel="noopener noreferrer" aria-label="University Place on Google Maps (opens in a new tab)">University Place</a>**, also known as the Drum Building, on the campus of **The University of Manchester** (176 Oxford Road). Manchester is a major UK city with a rich cultural, industrial, scientific, and creative history, and the University offers a large city-centre campus with teaching, research, cultural, and visitor facilities.
 
 Further details about rooms and social events will be added as the programme is confirmed.
 
