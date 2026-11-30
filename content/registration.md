@@ -15,7 +15,7 @@ Registration for CHR2027 is now open through the **University of Manchester eSto
 
 ### Authors of Accepted Contributions
 
-At least one author of every accepted paper must register for the conference by **December 7, 2026** and present the paper in person in Manchester. If no author has registered by that date, the presentation will be removed from the programme. Authors who already know that in-person presentation will not be possible should contact [pc@computational-humanities-research.org](mailto:pc@computational-humanities-research.org) as soon as possible.
+At least one author of every accepted paper must register for the conference by **December 4, 2026** and present the paper in person in Manchester. If no author has registered by that date, the presentation will be removed from the programme. Authors who already know that in-person presentation will not be possible should contact [pc@computational-humanities-research.org](mailto:pc@computational-humanities-research.org) as soon as possible.
 
 ## Registration Fees
 
