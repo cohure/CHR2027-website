@@ -404,7 +404,7 @@ input:focus-visible + label {
 <!-- HTML FOR PROGRAMME -->
 Programme for the [pre-conference workshops](#tuesday) on [Tuesday](#tuesday), 5 January 2027, and the main conference days on [Wednesday](#wednesday), [Thursday](#thursday), and [Friday](#friday), 6–8 January 2027.
 
-The programme is subject to change. Rooms, session chairs, keynote slots, lightning talks, and the poster session will be confirmed closer to the conference.
+The programme is subject to change. Rooms, session chairs, and keynote slots will be confirmed closer to the conference.
 
 CHR2027 takes place at **University Place** (the Drum Building), The University of Manchester, 176 Oxford Road, Manchester. See [*Venue*](/venue/) for details, [*Keynote Speakers*](/keynotes/) for the announced keynotes, and [*Workshops*](/workshops/) for the pre-conference workshops.
 
@@ -636,7 +636,7 @@ CHR2027 takes place at **University Place** (the Drum Building), The University 
         <tr>
             <td class="time">09:00 - 10:30</td>
             <td>
-                <span class="highlight">Lightning talks</span>
+                <span class="highlight"><a href="#lightningtalks">Lightning talks</a></span>
             </td>
         </tr>
         <tr>
@@ -687,7 +687,7 @@ CHR2027 takes place at **University Place** (the Drum Building), The University 
         <tr>
             <td class="time">17:00 - 18:00</td>
             <td>
-                <span class="highlight">Poster session</span>
+                <span class="highlight"><a href="#postersession">Poster session</a></span>
             </td>
         </tr>
         <tr>
@@ -704,6 +704,31 @@ CHR2027 takes place at **University Place** (the Drum Building), The University 
 
 <!-- detailed overview -->
 <h3 style="font-weight:bold; font-size:2.3em;">Detailed View</h3>
+<!-- Lightning talks -->
+<h2 style="font-weight:bold; font-size:1.8em;">Lightning Talks</h2>
+<div class="session-block alt-session">
+<h3 id="lightningtalks" alt="Lightning Talks (09:00-10:30)">Lightning Talks (09:00-10:30)</h3>
+<div class="meta-data bordered-layout"><span class="meta-section">Room: TBA</span><span class="separator"> | </span><span class="meta-section">Chair: TBA</span></div>
+<p class="paper-entry"><span class="paper-title">Data in context: Arvest 2.0, a multimodal environment between close and distant reading</span><br><span class="paper-authors">Jacob Hart, Erell Choulette and Clarisse Bardiot</span></p>
+<p class="paper-entry"><span class="paper-title">Software Engineer</span><br><span class="paper-authors">Korede Aderele</span></p>
+<p class="paper-entry"><span class="paper-title">Vox Lapidum: AI-Assisted Inquiry in Roman Epigraphy</span><br><span class="paper-authors">Federico Di Pasqua, Phillip Benjamin Ströbel, Anne Kolb, Jens Bartels, Johannes Graen, Ursula Stohler, Marcial Koch and Charlotte Axelsson</span></p>
+<p class="paper-entry"><span class="paper-title">Less is More? What Fragmentology can do to Mitigate Survivorship Bias in German- and Dutch- language Medieval Manuscripts</span><br><span class="paper-authors">Sofie Moors</span></p>
+<p class="paper-entry"><span class="paper-title">Building an Enriched Corpus of Low Countries Pamphlets to Detect Early Modern Echo Chambers (1550–1850)</span><br><span class="paper-authors">Alie Lassche</span></p>
+<p class="paper-entry"><span class="paper-title">Surfacing Mutual Aid in the Founders Online</span><br><span class="paper-authors">Shuyang Yu, Sandeep Soni, Andrew Davenport and Lauren Klein</span></p>
+<p class="paper-entry"><span class="paper-title">LLM-based Relation Extraction from Biographical Texts: Preliminary Experiments on the Austrian Biographical Dictionary (ÖBL)</span><br><span class="paper-authors">Marija Đokić Petrović, Matthias Schlögl, Max Beck and Elisabeth Eder</span></p>
+<p class="paper-entry"><span class="paper-title">Dilution Maps: A Computational Cartography of Political Fields in Early Modern Empires</span><br><span class="paper-authors">Luca Scholz</span></p>
+<p class="paper-entry"><span class="paper-title">Archival Map Sheets as Urban Electricity Networks</span><br><span class="paper-authors">Doruk Sen</span></p>
+<p class="paper-entry"><span class="paper-title">Where Was "the West"? A Reproducible Pipeline for Tracking Geographic Concepts in Presidential Rhetoric</span><br><span class="paper-authors">Cecily Zander</span></p>
+<p class="paper-entry"><span class="paper-title">WaST a statistical view on the Wave Model in linguistics</span><br><span class="paper-authors">Grégoire Clarté</span></p>
+<p class="paper-entry"><span class="paper-title">Semantic Repatriation: Measuring Colonial Meaning Loss in Multilingual AI through Algerian Cultural Concepts</span><br><span class="paper-authors">Elhadj Moussa Benmoussa</span></p>
+<p class="paper-entry"><span class="paper-title">Who Gets to Speak in AI News? A Pilot Study of Gendered Source Representation</span><br><span class="paper-authors">Minghui Zhao</span></p>
+<p class="paper-entry"><span class="paper-title">The Heftroman Corpus: 437 Million Tokens of German Popular Fiction in Derived Text Format</span><br><span class="paper-authors">Leonard Konle, Leinen Peter, Keli Du, Philippe Genêt, Fotis Jannidis, Christof Schöch and Leander Seige</span></p>
+<p class="paper-entry"><span class="paper-title">Semantic Upconversion of EPUBS: Text Type Classification with Open-Weight LLMs</span><br><span class="paper-authors">Marina Spielberg, Leonard Konle and Fotis Jannidis</span></p>
+<p class="paper-entry"><span class="paper-title">Emotional Structure of 20th-Century Russian Short Prose: A Comparison of Lexical and Reader-Perceived Affective Profiles</span><br><span class="paper-authors">Margarita A. Kirina</span></p>
+<p class="paper-entry"><span class="paper-title">Reading the Reader: A Mixed-Methods Approach to Reader Engagement in Chinese Web Novels</span><br><span class="paper-authors">Ze Yu and Yuerong Hu</span></p>
+<p class="paper-entry"><span class="paper-title">Evaluating Computer Vision Models on Long-Form Webtoon Images</span><br><span class="paper-authors">Xiaoyu Zhou, Federico Pianzola and Janina Wildfeuer</span></p>
+<p class="paper-entry"><span class="paper-title">Theory at Scale: Testing Ensembles of Interpretive Variables across Ten Thousand TikTok Videos</span><br><span class="paper-authors">Andres Karjus and Sander Paekivi</span></p>
+</div>
 <!-- session heading -->
 <h2 id="session4" style="font-weight:bold; font-size:1.8em;">Session 4</h2>
 <!-- Session 4A -->
@@ -801,6 +826,44 @@ CHR2027 takes place at **University Place** (the Drum Building), The University 
 <p class="paper-entry"><span class="paper-title">Making Lesbian Desire Legible: Authorial Position, Narrative Sanction, and Intimate Relations in Belle Époque French Fiction</span> <span class="paper-type">(short)</span><br><span class="paper-authors">Violette Saïag, Aurélien Pellet, Nicolas Baumard, Marie Puren and Florian Cafiero</span></p>
 <p class="paper-entry"><span class="paper-title">He Smirked Smirkingly: Gender in Straight and "Boys' Love" Romance Webnovels</span> <span class="paper-type">(long)</span><br><span class="paper-authors">Kiara Liu and Matthew Wilkens</span></p>
 <p class="paper-entry"><span class="paper-title">Do Fandoms Have a Voice? Tracing Stylistic Conventions across Fan Communities and Genre Norms</span> <span class="paper-type">(short)</span><br><span class="paper-authors">Marc Barcelos and Mia Jacobsen</span></p>
+</div>
+<!-- Poster session -->
+<h2 style="font-weight:bold; font-size:1.8em;">Poster Session</h2>
+<div class="session-block alt-session">
+<h3 id="postersession" alt="Poster Session (17:00-18:00)">Poster Session (17:00-18:00)</h3>
+<div class="meta-data bordered-layout"><span class="meta-section">Location: TBA</span></div>
+<p class="paper-entry"><span class="paper-title">A Bayesian Approach to Modality and Regionality in Medieval Chant</span><br><span class="paper-authors">Tim Eipert, Christoph Finkensiep and Fabian C. Moss</span></p>
+<p class="paper-entry"><span class="paper-title">De-idolization: Computational Evidence for a Multimodal Aesthetic Shift in Taiwanese Popular Music, 1990–2025</span><br><span class="paper-authors">Shuo Wang</span></p>
+<p class="paper-entry"><span class="paper-title">KERNEL: KERNEL Exists to Recognize Nucleus in Eclectic Lyrics</span><br><span class="paper-authors">Marceau Hernandez, Gaël Lejeune and Karine Abiven</span></p>
+<p class="paper-entry"><span class="paper-title">What Are True Crime Podcasts Anyway? Applying Biber’s Multidimensional Analysis to Podcast Transcripts</span><br><span class="paper-authors">Loren Verreyen and Mike Kestemont</span></p>
+<p class="paper-entry"><span class="paper-title">Automatic Iconographic Annotation of Medieval Illuminations: Comparing Generative Vision–Language Models and Supervised Discriminative Classifiers</span><br><span class="paper-authors">Vincent Jolivet, Lucas Terriel and Chahan Vidal-Gorène</span></p>
+<p class="paper-entry"><span class="paper-title">Text Says Girls, Images Say Boys: The Representation Gap in French Children's Literature (1833–1943) / A Joint Computational Analysis of Text and Illustration</span><br><span class="paper-authors">Denise Atzori and Thierry Poibeau</span></p>
+<p class="paper-entry"><span class="paper-title">A Few Good Charters: What the Scribes Left Unmarked — Gold, Silver, and Transfer in the Structural Segmentation of Medieval Charters</span><br><span class="paper-authors">Tamas Kovacs, Anguelos Nicolaou, Johannes Laroche and Georg Vogeler</span></p>
+<p class="paper-entry"><span class="paper-title">Woruldende: Eschatological Vocabulary in Old English Homilies</span><br><span class="paper-authors">Katrin Levy, Shai Gordin and Eliese-Sophia Lincke</span></p>
+<p class="paper-entry"><span class="paper-title">The (almost) invisible poet: How Vergilian is Ausonius’ Cento Nuptialis?</span><br><span class="paper-authors">Ben Nagy and Thibault Clérice</span></p>
+<p class="paper-entry"><span class="paper-title">Attested, Not Exhaustive: Constructing and Evaluating Benchmarks for Literary Intertextuality Detection</span><br><span class="paper-authors">Maria Levchenko</span></p>
+<p class="paper-entry"><span class="paper-title">The “Material Spectrum” of Literary Characters: Modelling Garment and Dietary Relations in Dream of the Red Chamber</span><br><span class="paper-authors">Maolin Chen and Chunyu Kit</span></p>
+<p class="paper-entry"><span class="paper-title">Characters’ Emotions. A study on direct, indirect and reflective descriptions of emotions in Early Modern English Dramatic Literature</span><br><span class="paper-authors">Gretel Goh and Joy Pang</span></p>
+<p class="paper-entry"><span class="paper-title">A Multilingual Dataset and Classifier for Narrative Events</span><br><span class="paper-authors">Noa Visser Solissa, Zitta Arlivia, Emma Dolci, Benedetta Ferrian, Hurrotul Firdausiyah, Andreas van Cranenburgh and Federico Pianzola</span></p>
+<p class="paper-entry"><span class="paper-title">Reflecting on the Hermeneutical Potential of Form-Based Vectors: First Experiments</span><br><span class="paper-authors">Luca Giovannini</span></p>
+<p class="paper-entry"><span class="paper-title">Finding Poems in the Princeton Prosody Archive</span><br><span class="paper-authors">Rebecca Sutton Koeser, Laure Thompson and Meredith Martin</span></p>
+<p class="paper-entry"><span class="paper-title">The Standardization of Fast Fiction: Methods and Preliminary Results</span><br><span class="paper-authors">Dennis Yi Tenen, Yingyi Shu and Narrative Intelligence Lab</span></p>
+<p class="paper-entry"><span class="paper-title">Frihed Changes Company: Selective Lexical Reorganization in Danish Fiction, 1870–1899</span><br><span class="paper-authors">Yuri Bizzoni</span></p>
+<p class="paper-entry"><span class="paper-title">Genre-Specific Language Change in Danish Newspapers, 1666–1849</span><br><span class="paper-authors">Pascale Feldkamp, Rie Schmidt Eriksen, Kit Morgenstjerne Ørskov, Yuri Bizzoni and Kristoffer Laigaard Nielbo</span></p>
+<p class="paper-entry"><span class="paper-title">The Speed of Reform Adoption: A Computational Study of 20th-century Norwegian Newspapers</span><br><span class="paper-authors">Amélie Quilichini, David Nabergoj, Antoine Doucet and Marko Robnik Šikonja</span></p>
+<p class="paper-entry"><span class="paper-title">Changes in the Coverage of East Asians in Historical American Print Media</span><br><span class="paper-authors">Samir Rangwalla and Shijia Liu</span></p>
+<p class="paper-entry"><span class="paper-title">Can Silence be Annotated? Auditing an Absence-Based Category in LLM Annotation of Le Gaulois (1905–1906)</span><br><span class="paper-authors">Ferdaous Affan</span></p>
+<p class="paper-entry"><span class="paper-title">Building Authority: Citation as a Strategy of Public Intellectual Legitimation in Italian Women’s Conferences, 1870–1936</span><br><span class="paper-authors">Daniela Vitagliano</span></p>
+<p class="paper-entry"><span class="paper-title">More Context, More Data, or Larger Models? Lessons Learned from Classifying Life Stages in 18th Century Biographies</span><br><span class="paper-authors">Patrick Daniel Brookshire</span></p>
+<p class="paper-entry"><span class="paper-title">Comparative Analysis of Family Structure in Historical Social Networks</span><br><span class="paper-authors">Peter Qi Zhan, Jasmin Bettstein and Tara Lee Andrews</span></p>
+<p class="paper-entry"><span class="paper-title">Compositional measures of linguistic diversity - adapting Jensen-Shannon Distance and Earth Mover’s Distance to a digital linguistic context</span><br><span class="paper-authors">Hannes Essfors</span></p>
+<p class="paper-entry"><span class="paper-title">Measuring linguistic diversity in Canada, 1991-2021 - A panel data analysis on provinces and territories</span><br><span class="paper-authors">Juliane Benson</span></p>
+<p class="paper-entry"><span class="paper-title">The seed-word conundrum: there is no such thing as too much contemporary influence for inferring historical emotion semantics of words</span><br><span class="paper-authors">Jona Hassenbach and Andreas Baumann</span></p>
+<p class="paper-entry"><span class="paper-title">Chronosensitive Representation as a Missing Dimension of Language Model Evaluation</span><br><span class="paper-authors">Noah Kim-Baumann and Torsten Hiltmann</span></p>
+<p class="paper-entry"><span class="paper-title">Assessing OCR Quality for Morphosyntactic Analysis in a French Corpus: Methodology and Application</span><br><span class="paper-authors">Qi Wang, Mélanie Barret, Astrid Chevance and Frédérique Mélanie-Becquet</span></p>
+<p class="paper-entry"><span class="paper-title">Revisiting the Tea Leaves Test: An LLM-Based Evaluation of Different Topic Modeling Approaches</span><br><span class="paper-authors">Andreas Niekler, Lukas Smolny and Manuel Burghardt</span></p>
+<p class="paper-entry"><span class="paper-title">A reproduction of the “Test for Uniformity of P-values”</span><br><span class="paper-authors">Keli Du, Christof Schöch and Julia Röttgermann</span></p>
+<p class="paper-entry"><span class="paper-title">Grammar on Trial: Forensic Authorship Verification across Twenty-Three Languages and Three Genres</span><br><span class="paper-authors">Lukasz Gagala</span></p>
 </div>
     </section>
   <!-- FRI -->
