@@ -47,7 +47,7 @@ CHR2027 is supported by organisations that advance digital scholarship and compu
       <span class="sponsor-logo"><img src="/images/sponsor-digital-scholar.svg" alt=""></span>
       <h3>Digital Scholar</h3>
     </a>
-    <p>Digital Scholar is a nonprofit that sustains open-source tools for research, publishing, and cultural heritage, including Zotero, Omeka, and Tropy. It supports five <a href="/bursaries/">CHR2027 bursaries</a> of &euro;500 each for early-career researchers.</p>
+    <p>Digital Scholar is a nonprofit that sustains open-source tools for research, publishing, and cultural heritage, including Zotero, Omeka, and Tropy.</p>
   </article>
   <article class="sponsor-entry">
     <a href="https://dhcraft.org/en/" target="_blank" rel="noopener noreferrer">
@@ -55,7 +55,6 @@ CHR2027 is supported by organisations that advance digital scholarship and compu
       <h3>Digital Humanities Craft</h3>
     </a>
     <p>Digital Humanities Craft provides IT services for research, including research software development, data modelling, LLM-assisted workflows and research tools.</p>
-    <p>Digital Humanities Craft is a bronze sponsor of CHR2027.</p>
   </article>
   <article class="sponsor-entry">
     <a href="https://n8cir.org.uk/" target="_blank" rel="noopener noreferrer">
@@ -73,7 +72,7 @@ CHR2027 is supported by organisations that advance digital scholarship and compu
     <span class="sponsor-logo"><img src="/images/support-digital-futures.png" alt=""></span>
     <h3>Digital Futures, The University of Manchester</h3>
   </a>
-  <p>Digital Futures brings together researchers across the University of Manchester to study and shape digital transformation, including its effects on culture and society. It provides financial support for CHR2027.</p>
+  <p>Digital Futures brings together researchers across the University of Manchester to study and shape digital transformation, including its effects on culture and society.</p>
 </article>
 
-The CHR2027 organisers thank our sponsors and institutional supporters for helping make the conference possible.
+Thank you to our sponsors and institutional supporters for helping make CHR2027 possible.
