@@ -84,6 +84,12 @@ Quick access to practical information about CHR2027:
             <div class="arrow" aria-hidden="true">→</div>
         </div>
     </a>
+    <a href="/sponsors/" class="banner" aria-label="View CHR2027 sponsors and institutional supporters">
+        <h2>Sponsors</h2>
+        <div class="banner-footer">
+            <div class="arrow" aria-hidden="true">→</div>
+        </div>
+    </a>
     <div class="banner banner-disabled" aria-label="Social event information to be confirmed">
         <h2>Social Events TBC</h2>
         <div class="banner-footer">

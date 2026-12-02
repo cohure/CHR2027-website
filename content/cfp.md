@@ -10,7 +10,7 @@ draft: false
 2. Notification to authors: October 23, 2026
 3. Bursary application deadline: November 6, 2026
 4. Deadline for the final revised paper: November 19, 2026 (23:59:59 Anywhere on Earth)
-5. Accepted-author registration deadline: December 4, 2026
+5. Accepted-author registration deadline: December 7, 2026
 6. Final programme published: December 2026
 7. Pre-conference workshops: January 5, 2027
 8. Conference: January 6-8, 2027
@@ -21,7 +21,7 @@ Authors of accepted papers must submit their final revised version through [Easy
 
 The presentation format stated in the acceptance notification may differ from the format originally requested. This affects only the conference presentation; the paper will appear in the proceedings in its original submission format.
 
-At least one author must register for the conference by **December 4, 2026** and present the paper in person in Manchester. If no author has registered by that date, the presentation will be removed from the programme. Authors who already know that in-person presentation will not be possible should contact [pc@computational-humanities-research.org](mailto:pc@computational-humanities-research.org) as soon as possible.
+At least one author must register for the conference by **December 7, 2026** and present the paper in person in Manchester. If no author has registered by that date, the presentation will be removed from the programme. Authors who already know that in-person presentation will not be possible should contact [pc@computational-humanities-research.org](mailto:pc@computational-humanities-research.org) as soon as possible.
 
 Digital Scholar is offering five €500 bursaries to support eligible early-career researchers. The application deadline is **November 6, 2026**; see the [Bursaries page](/bursaries/) for eligibility and application details.
 
