@@ -32,7 +32,7 @@ publishDir = "docs"
   [[menu.main]]
     identifier = "programme"
     name = "Programme"
-    url = "/programme"
+    url = "/programme_full/"
     weight = -1500
     
   [[menu.main]]

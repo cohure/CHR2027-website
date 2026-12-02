@@ -404,7 +404,7 @@ input:focus-visible + label {
 <!-- HTML FOR PROGRAMME -->
 Programme for the [pre-conference workshops](#tuesday) on [Tuesday](#tuesday), 5 January 2027, and the main conference days on [Wednesday](#wednesday), [Thursday](#thursday), and [Friday](#friday), 6–8 January 2027.
 
-This is a **draft programme** and remains subject to change. Rooms, session chairs, keynote slots, lightning talks, and the poster session will be confirmed closer to the conference.
+The programme is subject to change. Rooms, session chairs, keynote slots, lightning talks, and the poster session will be confirmed closer to the conference.
 
 CHR2027 takes place at **University Place** (the Drum Building), The University of Manchester, 176 Oxford Road, Manchester. See [*Venue*](/venue/) for details, [*Keynote Speakers*](/keynotes/) for the announced keynotes, and [*Workshops*](/workshops/) for the pre-conference workshops.
 
