@@ -205,6 +205,8 @@ place in Manchester, UK, from <b>5 to 8 January, 2027</b>. The event will be org
   </a> at the University of Manchester.
 </p>
 
+<p>Meet our <a href="/sponsors/">sponsors and institutional supporters</a>.</p>
+
 <div class="space" style="padding-top:0.5%;"></div>
 
 <div class="banner-grid">
