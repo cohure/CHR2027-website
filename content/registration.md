@@ -47,7 +47,7 @@ Each pre-conference workshop costs **£40** and must be registered for individua
 | --- | --- | ---: |
 | App Studies Workshop | Iain Emsley | £40 |
 | The Body as Evidence | Giacomo Alliata and Yumeng Hou | £40 |
-| Code Checks Workshop | Rebecca Koeser, Malte Vogl, and Miguel Escobar Varela | £40 |
+| Code Checks Workshop | Rebecca Koeser, Malte Vogl, and Miguel Vieira | £40 |
 | Envisioning Print | Giles Bergel | £40 |
 
 Two workshops will run in parallel during the morning and two during the afternoon. Participants may register for one morning and one afternoon workshop, but cannot attend two workshops running at the same time.

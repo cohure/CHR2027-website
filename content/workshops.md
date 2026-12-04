@@ -52,7 +52,11 @@ The workshop is organised around four to five cases: two from the organisers and
 
 ### Code Checks Workshop
 
-**Instructors:** Rebecca Koeser, Malte Vogl, and Miguel Escobar Varela
+**Instructors:** Rebecca Koeser, Malte Vogl, and Miguel Vieira
+
+**Facilitator:** Jacob Murel
+
+See the <a href="https://dh-tech.adho.org/2026/11/24/codecheck-workshop-at-chr2027/" target="_blank" rel="noopener noreferrer">DHTech workshop post</a> for the workshop schedule and the form to nominate a paper for a code check.
 
 Like any field of research that relies on computational methods, computational humanities depends on high-quality, or "good", code to produce reliable and reproducible research results. Code-quality assessment is context-dependent: functionality matters more than style for code accompanying a paper, while reusable software tools have a higher bar for quality. There is, however, still no full agreement on code quality or code review. Even at CHR, not all papers are accompanied by code, and when code is present it cannot always be run (Illmer 2025).
 
