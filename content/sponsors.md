@@ -63,6 +63,17 @@ CHR2027 is supported by organisations that advance digital scholarship and compu
     </a>
     <p>The N8 Centre of Excellence in Computationally Intensive Research supports collaboration across the N8 universities by developing computational research methods, skills, and facilities.</p>
   </article>
+  <article class="sponsor-entry">
+    <a href="https://www.overleaf.com/about" target="_blank" rel="noopener noreferrer">
+      <span class="sponsor-logo"><img src="/images/sponsor-overleaf.svg" alt=""></span>
+      <h3>Overleaf</h3>
+    </a>
+    <p>Overleaf is an online LaTeX editor that lets researchers write, edit, and compile documents together in real time.</p>
+  </article>
+  <article class="sponsor-entry">
+    <h3><a href="https://www.cambridge.org/core/" target="_blank" rel="noopener noreferrer">Cambridge University Press</a></h3>
+    <p>Cambridge University Press publishes <a href="https://computational-humanities-research.org/journal/" target="_blank" rel="noopener noreferrer"><em>Computational Humanities Research</em></a>, the CHR community's official open-access journal.</p>
+  </article>
 </div>
 
 ## Institutional Support
