@@ -68,15 +68,9 @@ Digital Scholar is offering five €500 bursaries to support eligible early-care
 
 ## Thursday Evening Dining
 
-There will **not** be a single formal conference dinner. Instead, the local organisers will arrange optional group dinners at several venues on **Thursday, 7 January 2027**. The venues will offer different menus and price points, including vegetarian options.
-
-Participants will be invited to sign up for their preferred option, and the organisers will make advance reservations based on the responses. These will be organised group dinners rather than simply a list of restaurant suggestions, making it easy for everyone to join, including participants who may not already know other attendees.
-
-The dinners are not included in the registration fee. Each participant will order and pay for their own food and drinks at their chosen venue.
+On **Thursday 7 January 2027**, attendees can join optional group dinners and pay for their own meal. The local organisers will request tables at sit-down restaurants after sign-up. Food-hall groups make their own plans. See [Social Events](/social_events/) for the sign-up, venues and dietary information.
 
 Manchester tap water is perfectly good to drink. At dinner, feel free to ask for tap water: licensed restaurants and pubs in England normally serve it free of charge on request.
-
-Further arrangements will be announced later, including the participating venues, indicative prices, menus and dietary information, the signup process, meeting points, and the cancellation deadline.
 
 ## Questions and Requirements
 

@@ -14,32 +14,13 @@ layout: single
     margin: 1rem 0 2rem;
 }
 
-/* Boxes for information still to be confirmed */
-.banner-disabled {
-    border-color: #ccc;
-    cursor: default;
-}
-
-.banner-disabled h2,
-.banner-disabled .arrow {
-    color: #757575;
-}
-
-.banner-disabled:hover {
-    background-color: white;
-    border-color: #ccc;
-}
-
-.banner-disabled:hover h2 {
-    color: #757575;
-}
 </style>
 
 <div class="space" style="padding-top:1%;"></div>
 
 The CHR2027 conference will take place at **<a href="https://maps.app.goo.gl/s7tfJrDo2SX39xJa9" target="_blank" rel="noopener noreferrer" aria-label="University Place on Google Maps (opens in a new tab)">University Place</a>**, also known as the Drum Building, on the campus of **The University of Manchester** (176 Oxford Road). Manchester is a major UK city with a rich cultural, industrial, scientific, and creative history, and the University offers a large city-centre campus with teaching, research, cultural, and visitor facilities.
 
-Further details about rooms and social events will be added as the programme is confirmed.
+See the [programme](/programme_full/) for session details and [Social Events](/social_events/) for Thursday's group dinners.
 
 <div class="space" style="padding-top:1%;"></div>
 
@@ -90,12 +71,12 @@ Quick access to practical information about CHR2027:
             <div class="arrow" aria-hidden="true">→</div>
         </div>
     </a>
-    <div class="banner banner-disabled" aria-label="Social event information to be confirmed">
-        <h2>Social Events TBC</h2>
+    <a href="/social_events/" class="banner" aria-label="View CHR2027 social events and Thursday dinner information">
+        <h2>Social Events</h2>
         <div class="banner-footer">
-            <div class="arrow" aria-hidden="true">…</div>
+            <div class="arrow" aria-hidden="true">→</div>
         </div>
-    </div>
+    </a>
 </div>
 
 <div class="space" style="padding-top:2%;"></div>
