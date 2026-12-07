@@ -74,6 +74,8 @@ Participants will be invited to sign up for their preferred option, and the orga
 
 The dinners are not included in the registration fee. Each participant will order and pay for their own food and drinks at their chosen venue.
 
+Manchester tap water is perfectly good to drink. At dinner, feel free to ask for tap water: licensed restaurants and pubs in England normally serve it free of charge on request.
+
 Further arrangements will be announced later, including the participating venues, indicative prices, menus and dietary information, the signup process, meeting points, and the cancellation deadline.
 
 ## Questions and Requirements

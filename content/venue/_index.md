@@ -106,6 +106,8 @@ Quick access to practical information about CHR2027:
 
 **Please note that bottled water will not be served.** Water dispensers are available at multiple locations across the conference buildings, so we recommend bringing your own refillable water bottle.
 
+To find a refill point, see the University of Manchester's <a href="https://documents.manchester.ac.uk/display.aspx?DocID=48487" target="_blank" rel="noopener noreferrer">drinking water dispenser list (PDF)</a> or the <a href="https://www.google.com/maps/d/viewer?mid=1_-A5xheAo_L8neFVMWR66_IiSMeYU5Oj&amp;ll=53.46612969906871%2C-2.232038308004103&amp;z=16" target="_blank" rel="noopener noreferrer">interactive campus sustainability map</a>. Some buildings may require swipe-card access.
+
 Coffee will be served during the mid-morning and mid-afternoon refreshment breaks, but not immediately after lunch. You may therefore also wish to bring a reusable cup, preferably an insulated one, if you would like to keep some coffee for later.
 
 <div class="space" style="padding-top:2%;"></div>
