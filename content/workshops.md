@@ -64,7 +64,7 @@ The approach proposed by the CODECHECK project (Eglen and Nüst 2019) is a workf
 
 ### Envisioning Print
 
-**Instructor:** Giles Bergel
+**Workshop team:** Guyda Armstrong, Giles Bergel, Ian Gifford, Kathryn Hempstead, Tom Higgins, Caroline Jay, Christopher Wilson, and Crystal Wu
 
 This workshop invites participants to engage with a highly interdisciplinary project, Envisioning Print, funded by Schmidt Sciences under its Humanities and AI Virtual Institute (HAVI) programme. Envisioning Print brings together researchers in computer vision, printing history, and Human-Computer Interaction at the Universities of Manchester and Oxford, working closely with Research Software Engineers at both institutions.
 

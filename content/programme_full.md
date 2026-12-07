@@ -464,6 +464,7 @@ CHR2027 takes place at **University Place** (the Drum Building), The University 
                 <div class="location">
                     <a href="/workshops/#code-checks-workshop">Code Checks Workshop</a><br>
                     <a href="/workshops/#envisioning-print">Envisioning Print</a><br>
+                    <strong>Workshop team:</strong> Guyda Armstrong, Giles Bergel, Ian Gifford, Kathryn Hempstead, Tom Higgins, Caroline Jay, Christopher Wilson, and Crystal Wu<br>
                     Refreshments 15:00 - 15:30: The Drum
                 </div>
             </td>
