@@ -31,8 +31,7 @@ For a spontaneous small-group meal, try [Jaffa](https://www.google.com/maps/sear
 
 - **Coeliac disease:** [Pho at the Corn Exchange](https://www.cornexchangemanchester.co.uk/venue/pho) and [Browns Manchester](https://www.browns-restaurants.co.uk/restaurants/northwest/manchester/menus/food) have gluten-free menus [accredited by Coeliac UK](https://www.coeliac.org.uk/gluten-free-accredited-venues/). Ask staff which dishes are covered. [Mowgli's non-gluten guidance](https://mowglistreetfood.com/faqs/are-there-non-gluten-options-at-mowgli/) says its non-gluten menu is unsuitable for people with coeliac disease because of possible cross-contact.
 - **Gluten or dairy intolerance:** [Dishoom's Manchester menu](https://www.dishoom.com/menu/manchester-all-day/) points to dishes for both and links to its [allergen menu](https://app.served-app.com/dishoom?menu=all-day). [Mowgli's Manchester menu](https://mowglistreetfood.com/restaurants/manchester/menus/food/) has ingredient filters, including gluten and milk. Ask whether the same options are available on the group menu.
-- **Vegetarian or vegan:** See [Dishoom's vegan menu](https://www.dishoom.com/menu/vegan-manchester/), [Mowgli's vegetarian and vegan options](https://mowglistreetfood.com/faqs/does-mowgli-have-vegan-or-vegetarian-options/) and [Rudy's menu FAQs](https://www.rudyspizza.co.uk/faqs/). [Circolo Popolare](https://www.circolopopolare.com/restaurants/circolopopolare-manchester) asks guests to discuss alternatives at booking and on arrival.
-- **Halal:** [Dishoom Manchester](https://www.dishoom.com/manchester/halal-restaurant-manchester/) explains which meats are halal-certified and how non-halal items are handled. Confirm your chosen dishes with staff.
+- **Vegetarian:** Most venues should have vegetarian options. If your group is booking a set menu, check which dishes are available when you book.
 
 For allergies such as nuts, sesame or shellfish, or other requirements such as kosher meals or a low-FODMAP diet, contact the venue before committing to a group. Ask about the exact group menu, shared equipment and cross-contact. At a food hall, check with the individual kitchen. Share dietary details privately with the restaurant and let the local organisers know privately if the group booking needs to account for them. [Food Standards Agency advice](https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers).
 
@@ -57,7 +56,31 @@ These are ideas for small groups arranging their own meals. Check the current me
 - [Richmond Tea Rooms, Gay Village](https://richmondtearooms.com/contact-us/) offers gluten-free afternoon tea.
 - [Ezra & Gil, Northern Quarter and Peter Street](https://www.ezraandgil.com/manchester-lunch) is a brunch and lunch option. Ask the branch what gluten-free choices are available.
 
-Several suggestions came from [@gfglee's Manchester recommendations](https://www.instagram.com/gfglee/).
+### Vegan Dining Ideas
+
+**Dinner and street food**
+
+- [Soots, Northern Quarter](https://www.sootsmcr.com/menu) serves fully plant-based pasta and small plates on Tib Street.
+- [Bundobust, Piccadilly and Oxford Street](https://bundobust.com/manchester/) serves vegetarian Indian street food with plenty of vegan dishes. See its [dietary FAQs](https://bundobust.com/faq/).
+- [Dishoom, Bridge Street](https://www.dishoom.com/menu/vegan-manchester/) has a dedicated vegan menu for breakfast, lunch and dinner.
+- [Mowgli, Corn Exchange](https://mowglistreetfood.com/restaurants/manchester/menus/food/) serves Indian street food and lets you filter the menu for vegan dishes.
+
+**Daytime options**
+
+- [Eighth Day Café, Oxford Road](https://8thday.coop/) near the University serves vegan and vegetarian lunches, with a changing menu of soups, dhals and hot mains.
+
+### Halal Dining Ideas
+
+**Curry Mile, Rusholme**
+
+- [MyLahore, 14–18 Wilmslow Road](https://www.mylahore.co.uk/restaurants/manchester/) serves British-Asian dishes and [states that all its food is halal](https://www.mylahore.co.uk/faqs/).
+- [Toro’s Steakhouse, Wilmslow Road](https://halalhmc.org/outlets/toros-steakhouse-manchester-wilmslow-road/) is listed as certified by the Halal Monitoring Committee.
+- [Jaffa, 185 Wilmslow Road](https://thehalalfoodindex.co.uk/jaffa-restaurant) is a casual Middle Eastern restaurant and takeaway listed in the Halal Food Index.
+
+**Near the city centre**
+
+- [Zouk Tea Bar & Grill, Chester Street](https://zoukteabar.co.uk/halal-restaurant-manchester) serves Indian and Pakistani food and states that all its meat is halal.
+- [Dishoom, Bridge Street](https://www.dishoom.com/manchester/halal-restaurant-manchester/) lists which meats are halal-certified and explains how other items are prepared. Ask staff about the dishes you plan to order.
 
 <figure>
     <img src="/images/Deansgate-Manchester.jpg" alt="Manchester city centre skyline and railway viaduct around Deansgate" width="2000" height="1125" loading="lazy" style="max-width: 100%; height: auto;">
