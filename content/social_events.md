@@ -29,12 +29,35 @@ For a spontaneous small-group meal, try [Jaffa](https://www.google.com/maps/sear
 
 ## Dietary Requirements
 
-- **Coeliac disease:** [Pho at the Corn Exchange](https://www.cornexchangemanchester.co.uk/venue/pho) is an additional small-group option. Pho's gluten-free offering is [accredited by Coeliac UK](https://www.coeliac.org.uk/gluten-free-accredited-venues/). Ask staff which dishes are covered. [Mowgli's non-gluten guidance](https://mowglistreetfood.com/faqs/are-there-non-gluten-options-at-mowgli/) says its non-gluten menu is unsuitable for people with coeliac disease because of possible cross-contact.
+- **Coeliac disease:** [Pho at the Corn Exchange](https://www.cornexchangemanchester.co.uk/venue/pho) and [Browns Manchester](https://www.browns-restaurants.co.uk/restaurants/northwest/manchester/menus/food) have gluten-free menus [accredited by Coeliac UK](https://www.coeliac.org.uk/gluten-free-accredited-venues/). Ask staff which dishes are covered. [Mowgli's non-gluten guidance](https://mowglistreetfood.com/faqs/are-there-non-gluten-options-at-mowgli/) says its non-gluten menu is unsuitable for people with coeliac disease because of possible cross-contact.
 - **Gluten or dairy intolerance:** [Dishoom's Manchester menu](https://www.dishoom.com/menu/manchester-all-day/) points to dishes for both and links to its [allergen menu](https://app.served-app.com/dishoom?menu=all-day). [Mowgli's Manchester menu](https://mowglistreetfood.com/restaurants/manchester/menus/food/) has ingredient filters, including gluten and milk. Ask whether the same options are available on the group menu.
 - **Vegetarian or vegan:** See [Dishoom's vegan menu](https://www.dishoom.com/menu/vegan-manchester/), [Mowgli's vegetarian and vegan options](https://mowglistreetfood.com/faqs/does-mowgli-have-vegan-or-vegetarian-options/) and [Rudy's menu FAQs](https://www.rudyspizza.co.uk/faqs/). [Circolo Popolare](https://www.circolopopolare.com/restaurants/circolopopolare-manchester) asks guests to discuss alternatives at booking and on arrival.
 - **Halal:** [Dishoom Manchester](https://www.dishoom.com/manchester/halal-restaurant-manchester/) explains which meats are halal-certified and how non-halal items are handled. Confirm your chosen dishes with staff.
 
 For allergies such as nuts, sesame or shellfish, or other requirements such as kosher meals or a low-FODMAP diet, contact the venue before committing to a group. Ask about the exact group menu, shared equipment and cross-contact. At a food hall, check with the individual kitchen. Share dietary details privately with the restaurant and let the local organisers know privately if the group booking needs to account for them. [Food Standards Agency advice](https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers).
+
+### More Gluten-Free Dining Ideas
+
+These are ideas for small groups arranging their own meals. Check the current menu with staff, especially if you need to avoid cross-contact.
+
+**British pub food and classics**
+
+- [The Wharf, Castlefield](https://www.brunningandprice.co.uk/thewharf/menus/daily-menu/) is a canalside pub. Its daily menu marks gluten-free and adaptable dishes and includes an allergen filter.
+- [Pieminister, Northern Quarter](https://www.pieminister.co.uk/northern-quarter) and [Deansgate](https://www.pieminister.co.uk/deansgate) serve gluten-free pies. Check the [allergen guide](https://www.pieminister.co.uk/allergens) for sides and gravy.
+- [Browns Manchester](https://www.browns-restaurants.co.uk/menus/gluten-free) offers British brasserie classics on a dedicated gluten-free menu. [Cosy Club, Corn Exchange](https://cosyclub.co.uk/location/manchester/) lists gluten-free options from breakfast through dinner.
+
+**Dinner and street food**
+
+- [Rosa's Thai, Deansgate](https://confidentialguides.com/food-drink/restaurants/rosas-thai-cafe-manchester-restaurant/) offers gluten-free Thai dishes. Ask for the current allergen menu.
+- [Salt & Pepper, High Street](https://saltpeppermcr.com/pages/menu-page) marks gluten-free dishes on its Chinese street-food menu. [Bundobust](https://bundobust.com/manchester/) lists gluten-free Indian street-food dishes at both Piccadilly and the Oxford Street brewery. See its [dietary FAQs](https://bundobust.com/faq/).
+- [Piccolino, Clarence Street](https://www.piccolinorestaurants.com/locations/manchester) lists gluten-free pasta in its [allergen guide](https://piccolinorestaurants.com/wp-content/uploads/sites/3/2026/04/V18-Piccolino-Flagship-Al-Cals-AW25-1-PDF.pdf#page=8). For a special-occasion dinner, ask [Australasia, Spinningfields](https://www.australasiamcr.co.uk/) what its current menu can accommodate.
+
+**Daytime options**
+
+- [Richmond Tea Rooms, Gay Village](https://richmondtearooms.com/contact-us/) offers gluten-free afternoon tea.
+- [Ezra & Gil, Northern Quarter and Peter Street](https://www.ezraandgil.com/manchester-lunch) is a brunch and lunch option. Ask the branch what gluten-free choices are available.
+
+Several suggestions came from [@gfglee's Manchester recommendations](https://www.instagram.com/gfglee/).
 
 <figure>
     <img src="/images/Deansgate-Manchester.jpg" alt="Manchester city centre skyline and railway viaduct around Deansgate" width="2000" height="1125" loading="lazy" style="max-width: 100%; height: auto;">
