@@ -20,7 +20,7 @@ You can leave an email address or phone number so others in your group can conta
 ## Where to Eat
 
 - **[Proloco](https://www.proloco.uk/):** £35 per person for a sharing menu and welcome drink for CHR2027 groups of 8–15.
-- **[Circolo Popolare](https://www.circolopopolare.com/restaurants/circolopopolare-manchester):** Group dinner menus were quoted at £54 and £64 per person. The separate £23 three-course menu is for lunch.
+- **[Circolo Popolare](https://www.circolopopolare.com/restaurants/circolopopolare-manchester):** 120 sign-up places, subject to booking confirmation. Estimated spend: £35–£40 per person. The local organisers need to confirm the final headcount and reservation with the venue by 31 December 2026.
 - **[Dishoom](https://www.dishoom.com/manchester/), [Mowgli](https://mowglistreetfood.com/restaurants/manchester/) and [Rudy's Peter Street](https://www.rudyspizza.co.uk/location/peter-st/):** Further options for sit-down meals. Regular pricing applies.
 - **[House of Social](https://houseofsocial.com/) and [Mackie Mayor](https://mackie-mayor.co.uk/faq/):** Walk-in food halls with several kitchens and regular prices. Seating is subject to availability, so a large group may need to split across tables.
 - **[Society](https://www.societymanchester.com/):** Several kitchens, with regular prices. Groups of eight or more can book directly with the venue if they want to reserve a table.
