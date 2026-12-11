@@ -10,62 +10,57 @@ Join fellow CHR2027 attendees for an optional group dinner after the poster sess
 
 ## Eating Out in Manchester
 
-For a spontaneous small-group meal, try [Jaffa](https://www.google.com/maps/search/?api=1&query=Jaffa+Restaurant+185+Wilmslow+Road+Manchester), [Walnut Persian](https://walnutpersian.has.restaurant/) or [Mughli](https://www.mughli.com/) on the Curry Mile. In Chinatown, try [Happy Seasons](https://happy-seasons.co.uk/about-us/) or [Yuzu](https://yuzumanchester.co.uk/). [Habesha](https://www.habesharestaurant.co.uk/) is on Sackville Street in the Gay Village, and [Red Chilli](https://www.redchillirestaurant.co.uk/index/fchilli/fchillidetail.html?id=14) is at 403–419 Oxford Road, near the University.
+These suggestions are for meals you arrange yourself. If you have a food allergy or a specific dietary requirement, check the current menu with the restaurant before booking. Ask about shared equipment and cross-contact. See the [Food Standards Agency’s advice on eating out with a food allergy](https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers).
 
-## Dietary Requirements
+### British Pub Food and Brasserie Classics
 
-- **Coeliac disease:** [Pho at the Corn Exchange](https://www.cornexchangemanchester.co.uk/venue/pho) and [Browns Manchester](https://www.browns-restaurants.co.uk/restaurants/northwest/manchester/menus/food) have gluten-free menus [accredited by Coeliac UK](https://www.coeliac.org.uk/gluten-free-accredited-venues/). Ask staff which dishes are covered. [Mowgli's non-gluten guidance](https://mowglistreetfood.com/faqs/are-there-non-gluten-options-at-mowgli/) says its non-gluten menu is unsuitable for people with coeliac disease because of possible cross-contact.
-- **Gluten or dairy intolerance:** [Dishoom's Manchester menu](https://www.dishoom.com/menu/manchester-all-day/) points to dishes for both and links to its [allergen menu](https://app.served-app.com/dishoom?menu=all-day). [Mowgli's Manchester menu](https://mowglistreetfood.com/restaurants/manchester/menus/food/) has ingredient filters, including gluten and milk. Ask whether the same options are available on the group menu.
-- **Vegetarian:** Most venues should have vegetarian options. If your group is booking a set menu, check which dishes are available when you book.
+- [The Wharf](https://www.brunningandprice.co.uk/thewharf/menus/daily-menu/), Castlefield: canalside pub food. The menu marks gluten-free and adaptable dishes and includes an allergen filter.
+- [Pieminister, Northern Quarter](https://www.pieminister.co.uk/northern-quarter) and [Deansgate](https://www.pieminister.co.uk/deansgate): savoury pies, including gluten-free options. Check the [allergen guide](https://www.pieminister.co.uk/allergens) for sides and gravy.
+- [Browns Manchester](https://www.browns-restaurants.co.uk/restaurants/northwest/manchester/menus/food): British brasserie classics, with plant-based options and a [gluten-free menu](https://www.browns-restaurants.co.uk/menus/gluten-free) accredited by Coeliac UK.
+- [Cosy Club](https://cosyclub.co.uk/location/manchester/), Corn Exchange: all-day dining with vegan and gluten-free options.
 
-For allergies such as nuts, sesame or shellfish, or other requirements such as kosher meals or a low-FODMAP diet, contact the venue before committing to a group. Ask about the exact group menu, shared equipment and cross-contact. At a food hall, check with the individual kitchen. Share dietary details privately with the restaurant and let the local organisers know privately if the group booking needs to account for them. [Food Standards Agency advice](https://www.gov.uk/government/publications/food-allergy-and-intolerance-advice-for-consumers).
+### Indian and Pakistani Food
 
-### More Gluten-Free Dining Ideas
+- [Bundobust](https://bundobust.com/manchester/), Piccadilly and Oxford Street: vegetarian Indian street food, including vegan and gluten-free dishes. See the [dietary FAQs](https://bundobust.com/faq/).
+- [Dishoom](https://www.dishoom.com/menu/manchester-all-day/), Bridge Street: Bombay café dishes, with a [vegan menu](https://www.dishoom.com/menu/vegan-manchester/) and options for gluten and dairy intolerances. See the [allergen menu](https://app.served-app.com/dishoom?menu=all-day) and [halal meat information](https://www.dishoom.com/manchester/halal-restaurant-manchester/).
+- [Mowgli](https://mowglistreetfood.com/restaurants/manchester/menus/food/), Corn Exchange: Indian street food with vegan options and menu filters for gluten and milk. Mowgli advises that its [non-gluten menu](https://mowglistreetfood.com/faqs/are-there-non-gluten-options-at-mowgli/) is **not suitable for people with coeliac disease or severe allergies** because of possible cross-contact.
+- [Mughli Charcoal Pit](https://www.mughli.com/), Curry Mile: Indian street food and charcoal grills.
+- [MyLahore](https://www.mylahore.co.uk/restaurants/manchester/), 14–18 Wilmslow Road: British-Asian dishes. The restaurant [states that all its food is halal](https://www.mylahore.co.uk/faqs/).
+- [Zouk Tea Bar & Grill](https://zoukteabar.co.uk/halal-restaurant-manchester), Chester Street: Indian and Pakistani cooking. The restaurant [states that all its meat is halal](https://zoukteabar.co.uk/faq).
 
-These are ideas for small groups arranging their own meals. Check the current menu with staff, especially if you need to avoid cross-contact.
+### Chinese and Japanese Food
 
-**British pub food and classics**
+- [Happy Seasons](https://happy-seasons.co.uk/about-us/), Chinatown: Hong Kong-style roast duck, crispy pork belly and char siu.
+- [Red Chilli](https://www.redchillirestaurant.co.uk/index/fchilli/fchillidetail.html?id=14), 403–419 Oxford Road: Chinese food close to the University.
+- [Salt & Pepper](https://saltpeppermcr.com/pages/menu-page), High Street: Chinese street food. Check the menu for dishes marked gluten-free.
+- [Yuzu](https://yuzumanchester.co.uk/), Chinatown: Japanese small plates, sashimi and rice bowls. The [menu](https://yuzumanchester.co.uk/menu) marks vegetarian and vegan options.
 
-- [The Wharf, Castlefield](https://www.brunningandprice.co.uk/thewharf/menus/daily-menu/) is a canalside pub. Its daily menu marks gluten-free and adaptable dishes and includes an allergen filter.
-- [Pieminister, Northern Quarter](https://www.pieminister.co.uk/northern-quarter) and [Deansgate](https://www.pieminister.co.uk/deansgate) serve gluten-free pies. Check the [allergen guide](https://www.pieminister.co.uk/allergens) for sides and gravy.
-- [Browns Manchester](https://www.browns-restaurants.co.uk/menus/gluten-free) offers British brasserie classics on a dedicated gluten-free menu. [Cosy Club, Corn Exchange](https://cosyclub.co.uk/location/manchester/) lists gluten-free options from breakfast through dinner.
+### Thai and Vietnamese Food
 
-**Dinner and street food**
+- [Rosa’s Thai](https://confidentialguides.com/food-drink/restaurants/rosas-thai-cafe-manchester-restaurant/), Deansgate: Thai curries and noodles. Ask for the current allergen menu to check gluten-free options.
+- [Pho](https://www.cornexchangemanchester.co.uk/venue/pho), Corn Exchange: Vietnamese noodle soups, rolls and curries, with vegan options and a gluten-free menu [accredited by Coeliac UK](https://www.coeliac.org.uk/gluten-free-accredited-venues/).
 
-- [Rosa's Thai, Deansgate](https://confidentialguides.com/food-drink/restaurants/rosas-thai-cafe-manchester-restaurant/) offers gluten-free Thai dishes. Ask for the current allergen menu.
-- [Salt & Pepper, High Street](https://saltpeppermcr.com/pages/menu-page) marks gluten-free dishes on its Chinese street-food menu. [Bundobust](https://bundobust.com/manchester/) lists gluten-free Indian street-food dishes at both Piccadilly and the Oxford Street brewery. See its [dietary FAQs](https://bundobust.com/faq/).
-- [Piccolino, Clarence Street](https://www.piccolinorestaurants.com/locations/manchester) lists gluten-free pasta in its [allergen guide](https://piccolinorestaurants.com/wp-content/uploads/sites/3/2026/04/V18-Piccolino-Flagship-Al-Cals-AW25-1-PDF.pdf#page=8). For a special-occasion dinner, ask [Australasia, Spinningfields](https://www.australasiamcr.co.uk/) what its current menu can accommodate.
+### Middle Eastern and Ethiopian Food
 
-**Daytime options**
+- [Jaffa](https://www.google.com/maps/search/?api=1&query=Jaffa+Restaurant+185+Wilmslow+Road+Manchester), 185 Wilmslow Road: casual Middle Eastern meals and takeaway. Listed as halal by the [Halal Food Index](https://thehalalfoodindex.co.uk/jaffa-restaurant).
+- [Walnut Persian](https://walnutpersian.has.restaurant/), Curry Mile: Persian [kebabs](https://walnutpersian.has.restaurant/menu/) with grilled tomatoes, rice or naan.
+- [Habesha](https://www.habesharestaurant.co.uk/), Sackville Street: Ethiopian dishes, including [vegetarian options](https://habesharestaurant.co.uk/menusOrig.html).
 
-- [Richmond Tea Rooms, Gay Village](https://richmondtearooms.com/contact-us/) offers gluten-free afternoon tea.
-- [Ezra & Gil, Northern Quarter and Peter Street](https://www.ezraandgil.com/manchester-lunch) is a brunch and lunch option. Ask the branch what gluten-free choices are available.
+### Italian Food and Pasta
 
-### Vegan Dining Ideas
+- [Piccolino](https://www.piccolinorestaurants.com/locations/manchester), Clarence Street: Italian classics with vegetarian, vegan and gluten-free options. See the [allergen guide](https://piccolinorestaurants.com/wp-content/uploads/sites/3/2026/04/V18-Piccolino-Flagship-Al-Cals-AW25-1-PDF.pdf#page=8) for pasta choices.
+- [Soots](https://www.sootsmcr.com/menu), Tib Street: entirely plant-based pasta and small plates. Request gluten-free pasta when booking.
 
-**Dinner and street food**
+### Steaks and Special-Occasion Dining
 
-- [Soots, Northern Quarter](https://www.sootsmcr.com/menu) serves fully plant-based pasta and small plates on Tib Street.
-- [Bundobust, Piccadilly and Oxford Street](https://bundobust.com/manchester/) serves vegetarian Indian street food with plenty of vegan dishes. See its [dietary FAQs](https://bundobust.com/faq/).
-- [Dishoom, Bridge Street](https://www.dishoom.com/menu/vegan-manchester/) has a dedicated vegan menu for breakfast, lunch and dinner.
-- [Mowgli, Corn Exchange](https://mowglistreetfood.com/restaurants/manchester/menus/food/) serves Indian street food and lets you filter the menu for vegan dishes.
+- [Toro’s Steakhouse](https://halalhmc.org/outlets/toros-steakhouse-manchester-wilmslow-road/), Wilmslow Road: steaks and grills, certified by the Halal Monitoring Committee.
+- [Australasia](https://www.australasiamcr.co.uk/), Spinningfields: international dishes and a tasting menu. Ask in advance about dietary requirements.
 
-**Daytime options**
+### Brunch, Lunch and Afternoon Tea
 
-- [Eighth Day Café, Oxford Road](https://8thday.coop/) near the University serves vegan and vegetarian lunches, with a changing menu of soups, dhals and hot mains.
-
-### Halal Dining Ideas
-
-**Curry Mile, Rusholme**
-
-- [MyLahore, 14–18 Wilmslow Road](https://www.mylahore.co.uk/restaurants/manchester/) serves British-Asian dishes and [states that all its food is halal](https://www.mylahore.co.uk/faqs/).
-- [Toro’s Steakhouse, Wilmslow Road](https://halalhmc.org/outlets/toros-steakhouse-manchester-wilmslow-road/) is listed as certified by the Halal Monitoring Committee.
-- [Jaffa, 185 Wilmslow Road](https://thehalalfoodindex.co.uk/jaffa-restaurant) is a casual Middle Eastern restaurant and takeaway listed in the Halal Food Index.
-
-**Near the city centre**
-
-- [Zouk Tea Bar & Grill, Chester Street](https://zoukteabar.co.uk/halal-restaurant-manchester) serves Indian and Pakistani food and states that all its meat is halal.
-- [Dishoom, Bridge Street](https://www.dishoom.com/manchester/halal-restaurant-manchester/) lists which meats are halal-certified and explains how other items are prepared. Ask staff about the dishes you plan to order.
+- [Eighth Day Café](https://8thday.coop/), Oxford Road: vegan and vegetarian lunches near the University, including soups, dhals and hot mains.
+- [Ezra & Gil](https://www.ezraandgil.com/manchester-lunch), Northern Quarter and Peter Street: brunch and lunch. Ask the branch about gluten-free choices.
+- [Richmond Tea Rooms](https://richmondtearooms.com/contact-us/), Sackville Street: afternoon tea with vegetarian and gluten-free options.
 
 <figure>
     <img src="/images/Deansgate-Manchester.jpg" alt="Manchester city centre skyline and railway viaduct around Deansgate" width="2000" height="1125" loading="lazy" style="max-width: 100%; height: auto;">
