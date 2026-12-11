@@ -694,9 +694,9 @@ CHR2027 takes place at **University Place** (the Drum Building), The University 
         <tr>
             <td class="time">Evening</td>
             <td>
-                Optional group dinners
+                <a href="/social_events/">Optional group dinners</a>
                 <div class="location">
-                    <a href="/social_events/">Dinner sign-up and restaurant options</a>
+                    The local organisers will email registered attendees with further details.
                 </div>
             </td>
         </tr>

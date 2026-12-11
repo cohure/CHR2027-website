@@ -68,7 +68,7 @@ Four half-day pre-conference workshops will take place, with two running in para
 | 15:30-17:00 | | Panel 6A | Panel 6B | Panel 6C |
 | 17:00-18:00 | Poster session | | | |
 
-Optional group dinners take place on Thursday evening. See [Social Events](/social_events/) for the sign-up, restaurant options and dietary information.
+Optional [group dinners](/social_events/) will take place on Thursday evening. The local organisers will email registered attendees with further details.
 {{< /programme-day >}}
 
 {{< programme-day id="friday" >}}

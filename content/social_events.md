@@ -6,24 +6,9 @@ draft: false
 
 ## Thursday Evening Dinners
 
-**Thursday 7 January 2027, after the poster session.** Join other CHR2027 attendees for an optional dinner in Manchester. Everyone pays for their own food and drinks.
+Join fellow CHR2027 attendees for an optional group dinner after the poster session on **Thursday 7 January 2027**. The local organisers will email registered attendees with further details.
 
-## Dinner Sign-up
-
-**Sign-up is not open yet.** We’ll post the shared Excel sheet here. Once it opens, please add your name under your chosen venue as soon as you can. Places at sit-down restaurants will be allocated **on a first-come, first-served basis**, subject to venue availability.
-
-You can leave an email address or phone number so others in your group can contact you. These fields are optional and visible to people who can access the sheet.
-
-- **Sit-down restaurants:** Once the lists are complete, the local organisers will request tables for the groups and share the confirmed time and any booking terms. Adding your name lets us count you in. Please wait for confirmation before making plans around a reservation.
-- **Food halls and informal meals:** Your group agrees its own meeting time and place. Walk in where the venue allows it. If you want guaranteed seats together, check availability or arrange a booking directly as a group.
-
-## Where to Eat
-
-- **[Proloco](https://www.proloco.uk/):** £35 per person for a sharing menu and welcome drink for CHR2027 groups of 8–15.
-- **[Circolo Popolare](https://www.circolopopolare.com/restaurants/circolopopolare-manchester):** 120 sign-up places, subject to booking confirmation. Estimated spend: £35–£40 per person. The local organisers need to confirm the final headcount and reservation with the venue by 31 December 2026.
-- **[Dishoom](https://www.dishoom.com/manchester/), [Mowgli](https://mowglistreetfood.com/restaurants/manchester/) and [Rudy's Peter Street](https://www.rudyspizza.co.uk/location/peter-st/):** Further options for sit-down meals. Regular pricing applies.
-- **[House of Social](https://houseofsocial.com/) and [Mackie Mayor](https://mackie-mayor.co.uk/faq/):** Walk-in food halls with several kitchens and regular prices. Seating is subject to availability, so a large group may need to split across tables.
-- **[Society](https://www.societymanchester.com/):** Several kitchens, with regular prices. Groups of eight or more can book directly with the venue if they want to reserve a table.
+## Eating Out in Manchester
 
 For a spontaneous small-group meal, try [Jaffa](https://www.google.com/maps/search/?api=1&query=Jaffa+Restaurant+185+Wilmslow+Road+Manchester), [Walnut Persian](https://walnutpersian.has.restaurant/) or [Mughli](https://www.mughli.com/) on the Curry Mile. In Chinatown, try [Happy Seasons](https://happy-seasons.co.uk/about-us/) or [Yuzu](https://yuzumanchester.co.uk/). [Habesha](https://www.habesharestaurant.co.uk/) is on Sackville Street in the Gay Village, and [Red Chilli](https://www.redchillirestaurant.co.uk/index/fchilli/fchillidetail.html?id=14) is at 403–419 Oxford Road, near the University.
 

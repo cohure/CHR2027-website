@@ -68,7 +68,7 @@ Digital Scholar is offering five €500 bursaries to support eligible early-care
 
 ## Thursday Evening Dining
 
-On **Thursday 7 January 2027**, attendees can join optional group dinners and pay for their own meal. The local organisers will request tables at sit-down restaurants after sign-up. Food-hall groups make their own plans. See [Social Events](/social_events/) for the sign-up, venues and dietary information.
+Optional [group dinners](/social_events/) will take place on **Thursday 7 January 2027** after the poster session. The local organisers will email registered attendees with further details.
 
 Manchester tap water is perfectly good to drink. At dinner, feel free to ask for tap water: licensed restaurants and pubs in England normally serve it free of charge on request.
 
