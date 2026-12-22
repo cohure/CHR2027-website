@@ -7,13 +7,17 @@ We are delighted to announce the first keynote speakers for **Computational Huma
 
 The keynote programme reflects CHR's commitment to bringing together internationally recognised researchers whose work advances computational approaches to the humanities while fostering dialogue across disciplines. Further keynote speakers and lecture details will be announced in due course.
 
-## [Katherine McDonough](https://www.lancaster.ac.uk/global-affairs/people/katherine-mcdonough)
-**Lancaster University (UK)**
+## [Katherine McDonough](https://www.cmu.edu/dietrich/history/people/faculty/mcdonough.html)
+**Carnegie Mellon University**
 
-Katherine McDonough is a historian and digital humanist whose research explores the intersections of environmental history, digital history, and the history of climate and environmental knowledge. Her work combines computational methods with historical inquiry to investigate long-term environmental change, textual archives, and the circulation of knowledge across time and space.
+### Abstract
+*The Tasks of Computational Humanities*
 
-She has led and contributed to numerous international projects in environmental humanities and digital scholarship, and is widely recognised for advancing computational approaches to historical research while maintaining a strong commitment to critical and interdisciplinary perspectives.
+AI advancements are challenging long-held assumptions about the nature of research. For the computational humanities, this has brought old debates back to center stage. If a suite of agents is formalizing your research process, and they can educate you along the way about the decisions you should be making, why learn to code or learn about the deep histories of computational methods that are being brought to bear on your sources and questions? If big tech is pushing us to embrace a task-free, natural-language research environment with AI assistants, how do we know what we are doing and why? In this talk, I hope to press pause for 1 hour while we consider the history of the “task.” Is understanding discrete tasks like part-of-speech tagging, object detection, or span classification passé? And what of the units of analysis they require? Who even decided what a unit of analysis should be for a given task? How do these historical decisions shape the work we do in computational humanities today? January is always a good time to take stock: let’s explore these basic elements underpinning computational humanities work and reflect on the unmooring of computational research from this historical context.
 
+### Bio
+
+Katherine McDonough has recently been appointed as Assistant Professor of History and Computational Humanities at Carnegie Mellon University after 3 years as Lecturer in DH at Lancaster University. Katherine’s research and teaching span multiple fields, from eighteenth-century France and nineteenth-century Britain to broader histories of information and infrastructure. She spends most of her time thinking about roads, railroads, gazetteers, encyclopedias, and maps. Her research applies computational methods to examine social, political, cultural, and environmental histories of these technologies. She directs the MapReader project.
 
 ## [Fotis Jannidis](https://www.germanistik.uni-wuerzburg.de/computerphilologie/team/jannidis/)
 
