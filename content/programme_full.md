@@ -877,7 +877,7 @@ CHR2027 takes place at **University Place** (the Drum Building), The University 
         <tr>
             <td class="time">09:00 - 10:00</td>
             <td>
-                <span class="highlight"><a href="/keynotes/">Keynote</a></span>
+                <span class="highlight"><a href="/keynotes/#fotis-jannidis">Keynote Fotis Jannidis: As We May Let Them Think</a></span>
             </td>
         </tr>
         <tr>
